@@ -1,0 +1,17 @@
+{
+  "name": "company-info-grabber",
+  "version": "1.0.0",
+  "description": "Company info grabber",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "Vjsdet",
+  "license": "ISC",
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "cypress": "12.17.4",
+    "cypress-downloadfile": "^1.2.4",
+    "cypress-mochawesome-reporter": "^3.8.2",
+    "moment": "^2.30.1"
+  }
+}
